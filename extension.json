@@ -1,9 +1,9 @@
 {
-  "name": "MangaUpdates Source",
-  "version": "1.1.0",
-  "description": "Usa MangaUpdates come sorgente primaria per i tuoi manga",
+  "name": "MangaUpdates Custom Source",
+  "version": "1.2.0",
+  "description": "Sorgente dati MangaUpdates per titoli non presenti su AniList",
   "main": "index.js",
-  "type": "manga-provider",
+  "type": "custom-source",
   "author": "IlTuonome",
   "permissions": ["network", "logger"]
 }
