@@ -1,0 +1,9 @@
+{
+  "name": "MangaUpdates Source",
+  "version": "1.1.0",
+  "description": "Usa MangaUpdates come sorgente primaria per i tuoi manga",
+  "main": "index.js",
+  "type": "manga-provider",
+  "author": "IlTuonome",
+  "permissions": ["network", "logger"]
+}
